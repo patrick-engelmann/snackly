@@ -1,4 +1,4 @@
-# Snacly
+# Snackly
 
 Sistemas para pedidos de comida.
 
