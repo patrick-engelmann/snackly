@@ -1,7 +1,7 @@
 from sqlmodel import SQLModel, Field
 from decimal import Decimal
 from datetime import datetime
-from statics.order_status import OrderStatus
+from enums.order_status import OrderStatus
 
 class Orders(SQLModel, table=True):
     __table__name = 'orders'

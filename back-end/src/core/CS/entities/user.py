@@ -1,5 +1,5 @@
 from sqlmodel import SQLModel, Field
-from statics.user_role import userRole
+from enums.user_role import userRole
 
 class User(SQLModel, table=True):
     __table__name = "users"

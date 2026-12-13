@@ -5,6 +5,4 @@ from supabase import create_client
 load_dotenv()
 url      = os.getenv("SUPABASE_URL")
 key      = os.getenv("SUPABASE_KEY")
-supabase = create_client(url, key)
-
-print("connected supabase database")
+client   = create_client(url, key)
